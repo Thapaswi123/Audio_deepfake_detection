@@ -41,10 +41,4 @@ This project includes a Streamlit web application that provides a user-friendly 
 Upload a WAV file in the Streamlit app, then select **Generate professional forensic report**. The report includes the uploaded filename and SHA-256 digest, whole-recording classification and raw model scores, Mel spectrogram, LIME and Grad-CAM explanations, and a timeline scored in non-overlapping two-second windows. Download the result as a PDF.
 
 The timeline represents model classifications of audio windows; it does not identify exact manipulation boundaries. Model scores are not calibrated probabilities, and the report is an automated screening aid rather than a certified forensic opinion.
-
-## Project Members
-- Aamir Hullur
-- Atharva Gurav
-- Aditi Govindu
-- Parth Godse
   
