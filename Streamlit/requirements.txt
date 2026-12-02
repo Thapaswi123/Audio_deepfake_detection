@@ -1,0 +1,14 @@
+streamlit==1.40.2
+opencv-python==4.10.0.84
+pandas==2.2.3
+librosa==0.10.2.post1
+tensorflow==2.15.1
+matplotlib==3.8.4
+keras==2.15.0
+Keras-Preprocessing==1.1.2
+lime==0.2.0.1
+scikit-image==0.24.0
+numpy==1.26.4
+soundfile==0.12.1
+Pillow==11.3.0
+reportlab==4.2.5
